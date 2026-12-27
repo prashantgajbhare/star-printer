@@ -1,0 +1,8 @@
+﻿{
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/prashantgajbhare/star-printer/raw/main/StarLaundry.apk",
+  "printerVersionCode": 5,
+  "printerVersionName": "1.0.4",
+  "printerApkUrl": "https://github.com/prashantgajbhare/star-printer/raw/main/StarPrinter.apk"
+}
